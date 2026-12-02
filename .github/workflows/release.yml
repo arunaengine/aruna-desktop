@@ -35,7 +35,7 @@ jobs:
             target: x86_64-pc-windows-msvc
             bundles: nsis
           # The app bundle is what the updater archives and replaces.
-          - os: macos-14
+          - os: macos-latest
             target: aarch64-apple-darwin
             bundles: app,dmg
     steps:
@@ -61,7 +61,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@stable
         with:
-          toolchain: 1.97.1
+          toolchain: 1.99.1
           targets: ${{ matrix.target }}
 
       - uses: Swatinem/rust-cache@v2
