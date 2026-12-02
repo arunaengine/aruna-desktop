@@ -58,7 +58,7 @@ dependencies = [
 
 [[package]]
 name = "aruna-desktop"
-version = "3.0.0-alpha.208"
+version = "3.0.0-alpha.232"
 dependencies = [
  "reqwest",
  "rustix",

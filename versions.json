@@ -1,11 +1,11 @@
 {
   "aruna": {
-    "version": "3.0.0-alpha.208",
-    "ref": "f28d8ea8aae39897a892047f0fe4210c99b23811"
+    "version": "3.0.0-alpha.232",
+    "ref": "217bd78b2d083b30bdd4e67f01300075ebaa0c99"
   },
   "portal": {
-    "tag": "v0.6.22-portal.1",
-    "ref": "0b7eb521de9a499d7d12a444df6b472ecf1bdf7b",
-    "sha256": "d52e3ecfa6606cea05d55abebe3a94def0f7253651968386948c453af99d0653"
+    "tag": "v0.6.25-portal.1",
+    "ref": "59d3641bdbc3ff98dbc5add9da31a2ecc11b2bc1",
+    "sha256": "d279f872d6e8ca1b97b41c34df9ab4cf9e4811d2b59273a9e8f9e2d24c89ced0"
   }
 }
